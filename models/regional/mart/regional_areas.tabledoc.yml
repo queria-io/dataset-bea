@@ -1,0 +1,16 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 地域経済勘定の地域
+description: |-
+  地域の一覧です。1 行が 1 地域です。
+primary_key: [geo_fips]
+sources: [bea]
+columns:
+  - name: geo_fips
+    title: 地域コード
+    description: 5 桁。州は州の番号の後に 000（カリフォルニアは 06000）、郡は州の番号と郡の番号、全国は 00000
+  - name: name
+    title: 地域名（英語）
+  - name: area_type
+    title: 地域の種類
+    description: country は全国、region は州をまとめた 8 地域、state は州とワシントン D.C.、county は郡、metropolitan area は都市圏、portion は全国や州の中の都市圏の部分とそれ以外の部分
+    dimension: categorical

@@ -1,0 +1,23 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 地域経済勘定の項目
+description: |-
+  統計表ごとの項目（行）の一覧です。1 行が 1 つの統計表の 1 項目です。
+primary_key: [table_code, line_code]
+sources: [bea]
+columns:
+  - name: table_code
+    title: 統計表コード
+    description: regional.tables の table_code と同じ
+    dimension: categorical
+  - name: line_code
+    title: 行コード
+    description: 同じ番号でも、統計表が違えば別の項目を指す
+  - name: description
+    title: 項目名（英語）
+  - name: industry_code
+    title: 産業分類コード
+    description: NAICS か SIC のコード。産業の項目でなければ空
+  - name: unit
+    title: 単位（英語）
+    description: Thousands of dollars は千ドル、Millions of current dollars は百万ドル（名目）、Millions of chained 2017 dollars は 2017 年基準の連鎖実質の百万ドル
+    dimension: categorical

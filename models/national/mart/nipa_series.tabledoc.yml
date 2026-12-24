@@ -1,0 +1,23 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 国民所得・生産勘定の系列
+description: |-
+  国民所得・生産勘定（NIPA）の系列の一覧です。1 行が 1 系列です。
+primary_key: [series_code]
+sources: [bea]
+columns:
+  - name: series_code
+    title: 系列コード
+    description: BEA のコード。例は A191RC（名目 GDP）、A191RX（実質 GDP）、A191RL（実質 GDP の前期比年率）
+  - name: label
+    title: 名前（英語）
+  - name: metric
+    title: 指標の種類（英語）
+    description: Current Dollars は名目の金額、Chained Dollars は連鎖実質の金額、Fisher Price Index は価格指数、Fisher Quantity Index は数量指数
+    dimension: categorical
+  - name: calculation_type
+    title: 計算の種類（英語）
+    description: Level は水準、Percent change, annual rate は前期比年率、Percent change, year ago は前年同期比
+    dimension: categorical
+  - name: unit_multiplier
+    title: 単位の倍率
+    description: 値にこの数を掛けると、金額ならドル、人数なら人になる。1000000 なら値は百万単位
