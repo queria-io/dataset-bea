@@ -1,0 +1,19 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 地域経済勘定の統計表
+description: |-
+  地域経済勘定の統計表の一覧です。1 行が 1 つの統計表です。
+primary_key: [table_code]
+sources: [bea]
+columns:
+  - name: table_code
+    title: 統計表コード
+    description: 頭の 2 文字が地域と周期を表す。SA は州の年、SQ は州の四半期、CA は郡の年、MA は都市圏の年、PA は州の中の都市圏とそれ以外の年
+  - name: title
+    title: 題名（英語）
+    description: historical と SIC industry が付くものは、古い産業分類による過去の統計表
+  - name: last_updated_on
+    title: 更新日
+    description: BEA が統計表を最後に更新した日
+  - name: source_url
+    title: 出典 URL
+    description: BEA が配布する ZIP ファイル

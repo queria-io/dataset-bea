@@ -1,0 +1,42 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 地域経済勘定の値
+description: |-
+  地域ごとの値です。1 行が 1 つの統計表の 1 項目の 1 地域の 1 時期です。
+
+  - table_code と line_code を 1 つに絞ってから使ってください。項目名と単位は regional.lines にあります
+  - 全国・8 地域・州・郡が同じ表に入っています。合計するときは regional.areas の area_type で 1 種類に絞ってください
+  - GDP の全国の値は、国外にある連邦政府の活動を含むため、州の合計より 0.5〜0.8% 大きくなります
+  - 四半期の金額は季節調整済みの年率です。4 期を足さないでください
+  - 値は後から改定されます。この表は最新の公表の値だけを持ちます
+primary_key: [table_code, line_code, geo_fips, period_start]
+sources: [bea]
+columns:
+  - name: table_code
+    title: 統計表コード
+    description: regional.tables の table_code と同じ
+    dimension: categorical
+  - name: line_code
+    title: 行コード
+    description: regional.lines の line_code と同じ
+    dimension: categorical
+  - name: geo_fips
+    title: 地域コード
+    description: regional.areas の geo_fips と同じ
+    dimension: categorical
+  - name: frequency
+    title: 周期
+    description: annual は年、quarterly は四半期
+    dimension: categorical
+  - name: period_start
+    title: 時期の初日
+    description: 2026 年第 3 四半期なら 2026-07-01
+  - name: value
+    title: 値
+    description: 公表されていなければ空
+  - name: missing_code
+    title: 値がない理由
+    description: D は個別の事業者の情報を守るための非公表、NA は値なし、NM は意味のある値にならない、L と T は小さすぎて表示されない値
+    dimension: categorical
+  - name: source_url
+    title: 出典 URL
+    description: BEA が配布する ZIP ファイル

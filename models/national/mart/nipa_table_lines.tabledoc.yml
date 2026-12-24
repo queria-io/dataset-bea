@@ -1,0 +1,20 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 国民所得・生産勘定の表と行
+description: |-
+  BEA が公表する統計表のどの行に、どの系列が載っているかです。1 行が 1 つの統計表の 1 行の 1 系列です。統計表の題名から系列を探すときに使います。
+primary_key: [table_id, line_number, series_code]
+sources: [bea]
+columns:
+  - name: table_id
+    title: 統計表 ID
+    description: 例は T10101（実質 GDP の前期比）、T10105（名目 GDP）
+    dimension: categorical
+  - name: line_number
+    title: 行番号
+  - name: table_title
+    title: 統計表の題名（英語）
+  - name: series_code
+    title: 系列コード
+    description: nipa_series の series_code と同じ
+  - name: label
+    title: 系列の名前（英語）
