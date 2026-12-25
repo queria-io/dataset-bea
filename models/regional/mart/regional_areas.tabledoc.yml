@@ -1,16 +1,31 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 地域経済勘定の地域
-description: |-
-  地域の一覧です。1 行が 1 地域です。
+title:
+  ja: 地域経済勘定の地域
+  en: Regional Economic Accounts areas
+description:
+  ja: |-
+    地域の一覧です。1 行が 1 地域です。
+  en: |-
+    List of areas. One row is one area.
 primary_key: [geo_fips]
 sources: [bea]
 columns:
   - name: geo_fips
-    title: 地域コード
-    description: 5 桁。州は州の番号の後に 000（カリフォルニアは 06000）、郡は州の番号と郡の番号、全国は 00000
+    title:
+      ja: 地域コード
+      en: Area code
+    description:
+      ja: 5 桁。州は州の番号の後に 000（カリフォルニアは 06000）、郡は州の番号と郡の番号、全国は 00000
+      en: 5 digits. A state is the state number followed by 000 (California is 06000), a county is the state number and the county number, and the nation is 00000
   - name: name
-    title: 地域名（英語）
+    title:
+      ja: 地域名（英語）
+      en: Area name (in English)
   - name: area_type
-    title: 地域の種類
-    description: country は全国、region は州をまとめた 8 地域、state は州とワシントン D.C.、county は郡、metropolitan area は都市圏、portion は全国や州の中の都市圏の部分とそれ以外の部分
+    title:
+      ja: 地域の種類
+      en: Area type
+    description:
+      ja: country は全国、region は州をまとめた 8 地域、state は州とワシントン D.C.、county は郡、metropolitan area は都市圏、portion は全国や州の中の都市圏の部分とそれ以外の部分
+      en: country is the nation, region is the 8 regions that group the states, state is the states and Washington, D.C., county is a county, metropolitan area is a metropolitan area, and portion is the metropolitan portion and the remaining portion within the nation or a state
     dimension: categorical

@@ -1,23 +1,46 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 地域経済勘定の項目
-description: |-
-  統計表ごとの項目（行）の一覧です。1 行が 1 つの統計表の 1 項目です。
+title:
+  ja: 地域経済勘定の項目
+  en: Regional Economic Accounts line items
+description:
+  ja: |-
+    統計表ごとの項目（行）の一覧です。1 行が 1 つの統計表の 1 項目です。
+  en: |-
+    List of items (lines) in each statistical table. One row is one item of one statistical table.
 primary_key: [table_code, line_code]
 sources: [bea]
 columns:
   - name: table_code
-    title: 統計表コード
-    description: regional.tables の table_code と同じ
+    title:
+      ja: 統計表コード
+      en: Table code
+    description:
+      ja: regional.tables の table_code と同じ
+      en: Same as table_code in regional.tables
     dimension: categorical
   - name: line_code
-    title: 行コード
-    description: 同じ番号でも、統計表が違えば別の項目を指す
+    title:
+      ja: 行コード
+      en: Line code
+    description:
+      ja: 同じ番号でも、統計表が違えば別の項目を指す
+      en: The same number refers to a different item in a different statistical table
   - name: description
-    title: 項目名（英語）
+    title:
+      ja: 項目名（英語）
+      en: Item name (in English)
   - name: industry_code
-    title: 産業分類コード
-    description: NAICS か SIC のコード。産業の項目でなければ空
+    title:
+      ja: 産業分類コード
+      en: Industry classification code
+    description:
+      ja: NAICS か SIC のコード。産業の項目でなければ空
+      en: NAICS or SIC code. Empty if the item is not an industry
   - name: unit
-    title: 単位（英語）
-    description: Thousands of dollars は千ドル、Millions of current dollars は百万ドル（名目）、Millions of chained 2017 dollars は 2017 年基準の連鎖実質の百万ドル
+    title:
+      ja: 単位（英語）
+      en: Unit (in English)
+    description:
+      ja: Thousands of dollars は千ドル、Millions of current dollars は百万ドル（名目）、Millions of chained 2017 dollars は 2017 年基準の連鎖実質の百万ドル
+      en: Thousands of dollars is thousands of dollars, Millions of current dollars is millions of dollars (current dollars), and Millions of chained 2017 dollars is millions of chained (2017) dollars
     dimension: categorical

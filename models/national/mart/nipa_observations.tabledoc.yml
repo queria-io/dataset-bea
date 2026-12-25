@@ -1,28 +1,56 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 国民所得・生産勘定の値
-description: |-
-  系列ごとの値です。1 行が 1 系列の 1 時期です。
+title:
+  ja: 国民所得・生産勘定の値
+  en: National Income and Product Accounts values
+description:
+  ja: |-
+    系列ごとの値です。1 行が 1 系列の 1 時期です。
 
-  - 同じ系列に年・四半期・月の値があることがあります。frequency で 1 つに絞ってから使ってください
-  - 値の単位は nipa_series の metric・calculation_type・unit_multiplier を見てください
-  - 四半期と月の金額の多くは、季節調整済みの年率です。4 期や 12 か月を足さないでください
-  - 値は後から改定されます。この表は最新の公表の値だけを持ちます
+    - 同じ系列に年・四半期・月の値があることがあります。frequency で 1 つに絞ってから使ってください
+    - 値の単位は nipa_series の metric・calculation_type・unit_multiplier を見てください
+    - 四半期と月の金額の多くは、季節調整済みの年率です。4 期や 12 か月を足さないでください
+    - 値は後から改定されます。この表は最新の公表の値だけを持ちます
+  en: |-
+    Values by series. One row is one period of one series.
+
+    - The same series can have annual, quarterly and monthly values. Filter to one frequency before you use them
+    - For the units of the values, see metric, calculation_type and unit_multiplier in nipa_series
+    - Most quarterly and monthly dollar amounts are seasonally adjusted at annual rates. Do not add up 4 quarters or 12 months
+    - Values are revised later. This table has only the latest published values
 primary_key: [series_code, frequency, period_start]
 sources: [bea]
 columns:
   - name: series_code
-    title: 系列コード
-    description: nipa_series の series_code と同じ
+    title:
+      ja: 系列コード
+      en: Series code
+    description:
+      ja: nipa_series の series_code と同じ
+      en: Same as series_code in nipa_series
     dimension: categorical
   - name: frequency
-    title: 周期
-    description: annual は年、quarterly は四半期、monthly は月
+    title:
+      ja: 周期
+      en: Frequency
+    description:
+      ja: annual は年、quarterly は四半期、monthly は月
+      en: annual is yearly, quarterly is by quarter, monthly is by month
     dimension: categorical
   - name: period_start
-    title: 時期の初日
-    description: 2026 年第 3 四半期なら 2026-07-01
+    title:
+      ja: 時期の初日
+      en: First day of the period
+    description:
+      ja: 2026 年第 3 四半期なら 2026-07-01
+      en: The third quarter of 2026 is 2026-07-01
   - name: value
-    title: 値
+    title:
+      ja: 値
+      en: Value
   - name: source_url
-    title: 出典 URL
-    description: BEA の統計表のページ
+    title:
+      ja: 出典 URL
+      en: Source URL
+    description:
+      ja: BEA の統計表のページ
+      en: BEA page for the statistical tables
