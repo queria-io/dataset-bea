@@ -1,23 +1,46 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 国民所得・生産勘定の系列
-description: |-
-  国民所得・生産勘定（NIPA）の系列の一覧です。1 行が 1 系列です。
+title:
+  ja: 国民所得・生産勘定の系列
+  en: National Income and Product Accounts series
+description:
+  ja: |-
+    国民所得・生産勘定（NIPA）の系列の一覧です。1 行が 1 系列です。
+  en: |-
+    List of series in the National Income and Product Accounts (NIPAs). One row is one series.
 primary_key: [series_code]
 sources: [bea]
 columns:
   - name: series_code
-    title: 系列コード
-    description: BEA のコード。例は A191RC（名目 GDP）、A191RX（実質 GDP）、A191RL（実質 GDP の前期比年率）
+    title:
+      ja: 系列コード
+      en: Series code
+    description:
+      ja: BEA のコード。例は A191RC（名目 GDP）、A191RX（実質 GDP）、A191RL（実質 GDP の前期比年率）
+      en: BEA code. Examples are A191RC (current-dollar GDP), A191RX (real GDP) and A191RL (percent change in real GDP from the preceding quarter at an annual rate)
   - name: label
-    title: 名前（英語）
+    title:
+      ja: 名前（英語）
+      en: Name (in English)
   - name: metric
-    title: 指標の種類（英語）
-    description: Current Dollars は名目の金額、Chained Dollars は連鎖実質の金額、Fisher Price Index は価格指数、Fisher Quantity Index は数量指数
+    title:
+      ja: 指標の種類（英語）
+      en: Type of metric (in English)
+    description:
+      ja: Current Dollars は名目の金額、Chained Dollars は連鎖実質の金額、Fisher Price Index は価格指数、Fisher Quantity Index は数量指数
+      en: Current Dollars is a current-dollar amount, Chained Dollars is a chained-dollar real amount, Fisher Price Index is a price index, and Fisher Quantity Index is a quantity index
     dimension: categorical
   - name: calculation_type
-    title: 計算の種類（英語）
-    description: Level は水準、Percent change, annual rate は前期比年率、Percent change, year ago は前年同期比
+    title:
+      ja: 計算の種類（英語）
+      en: Type of calculation (in English)
+    description:
+      ja: Level は水準、Percent change, annual rate は前期比年率、Percent change, year ago は前年同期比
+      en: Level is the level, Percent change, annual rate is the percent change from the preceding period at an annual rate, and Percent change, year ago is the percent change from the same period one year earlier
     dimension: categorical
   - name: unit_multiplier
-    title: 単位の倍率
-    description: 値にこの数を掛けると、金額ならドル、人数なら人になる。1000000 なら値は百万単位
+    title:
+      ja: 単位の倍率
+      en: Unit multiplier
+    description:
+      ja: 値にこの数を掛けると、金額ならドル、人数なら人になる。1000000 なら値は百万単位
+      en: Multiply the value by this number to get dollars for amounts or persons for counts of people. 1000000 means the value is in millions

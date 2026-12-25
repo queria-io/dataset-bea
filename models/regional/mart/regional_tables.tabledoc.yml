@@ -1,19 +1,40 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 地域経済勘定の統計表
-description: |-
-  地域経済勘定の統計表の一覧です。1 行が 1 つの統計表です。
+title:
+  ja: 地域経済勘定の統計表
+  en: Regional Economic Accounts statistical tables
+description:
+  ja: |-
+    地域経済勘定の統計表の一覧です。1 行が 1 つの統計表です。
+  en: |-
+    List of the statistical tables of the Regional Economic Accounts. One row is one statistical table.
 primary_key: [table_code]
 sources: [bea]
 columns:
   - name: table_code
-    title: 統計表コード
-    description: 頭の 2 文字が地域と周期を表す。SA は州の年、SQ は州の四半期、CA は郡の年、MA は都市圏の年、PA は州の中の都市圏とそれ以外の年
+    title:
+      ja: 統計表コード
+      en: Table code
+    description:
+      ja: 頭の 2 文字が地域と周期を表す。SA は州の年、SQ は州の四半期、CA は郡の年、MA は都市圏の年、PA は州の中の都市圏とそれ以外の年
+      en: The first 2 letters indicate the area and frequency. SA is annual for states, SQ is quarterly for states, CA is annual for counties, MA is annual for metropolitan areas, and PA is annual for the metropolitan and remaining portions of states
   - name: title
-    title: 題名（英語）
-    description: historical と SIC industry が付くものは、古い産業分類による過去の統計表
+    title:
+      ja: 題名（英語）
+      en: Title (in English)
+    description:
+      ja: historical と SIC industry が付くものは、古い産業分類による過去の統計表
+      en: Those marked historical and SIC industry are past statistical tables based on the old industry classification
   - name: last_updated_on
-    title: 更新日
-    description: BEA が統計表を最後に更新した日
+    title:
+      ja: 更新日
+      en: Last updated date
+    description:
+      ja: BEA が統計表を最後に更新した日
+      en: Date BEA last updated the statistical table
   - name: source_url
-    title: 出典 URL
-    description: BEA が配布する ZIP ファイル
+    title:
+      ja: 出典 URL
+      en: Source URL
+    description:
+      ja: BEA が配布する ZIP ファイル
+      en: ZIP file distributed by BEA
