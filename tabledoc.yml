@@ -24,6 +24,7 @@ topics:
   - 州
   - 郡
 language: ja
+spatial_coverage: [US]
 
 licenses:
   - id: us-public-domain
