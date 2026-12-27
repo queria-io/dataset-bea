@@ -59,3 +59,7 @@ FROM bea.regional.lines l
 JOIN bea.regional.tables t USING (table_code)
 WHERE t.title ILIKE '%price parities%';
 ```
+
+## ライセンス
+
+このリポジトリのコードのライセンスは [MIT](LICENSE.md) です。データには適用されません。データの利用条件は、出典の説明を確認してください。
