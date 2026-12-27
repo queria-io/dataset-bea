@@ -13,16 +13,27 @@ description:
 
     The source is BEA. The values are the figures as published by BEA. Queria reshapes the periods laid out side by side into long-format tables.
 topics:
-  - 米国
-  - アメリカ
-  - BEA
-  - GDP
-  - 個人所得
-  - 個人消費
-  - 物価
-  - 国民経済計算
-  - 州
-  - 郡
+  ja:
+    - 米国
+    - アメリカ
+    - BEA
+    - GDP
+    - 個人所得
+    - 個人消費
+    - 物価
+    - 国民経済計算
+    - 州
+    - 郡
+  en:
+    - United States
+    - BEA
+    - GDP
+    - personal income
+    - consumer spending
+    - prices
+    - national accounts
+    - states
+    - counties
 language: ja
 spatial_coverage: [US]
 
