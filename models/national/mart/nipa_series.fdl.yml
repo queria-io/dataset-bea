@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: national.nipa_series
 title:
   ja: 国民所得・生産勘定の系列
   en: National Income and Product Accounts series

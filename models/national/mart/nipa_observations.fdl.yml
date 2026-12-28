@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: national.nipa_observations
 title:
   ja: 国民所得・生産勘定の値
   en: National Income and Product Accounts values
