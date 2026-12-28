@@ -1,0 +1,5 @@
+$schema: https://fdl.queria.io/schemas/schema/v1.json
+schema: national
+title:
+  ja: 全国（国民所得・生産勘定）
+  en: National (National Income and Product Accounts)

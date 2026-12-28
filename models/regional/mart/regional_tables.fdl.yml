@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: regional.tables
 title:
   ja: 地域経済勘定の統計表
   en: Regional Economic Accounts statistical tables
